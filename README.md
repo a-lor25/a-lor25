@@ -26,7 +26,7 @@ ________________________________________
 
 •	Key Features: Complex multi-step tracking progress bar, high-fidelity corporate branding, clean data alignment, and structural nested tables.
 
-•	Live Link: View Template
+•	Live Link: View Template https://github.com/a-lor25/UPS-trackingEmail
 
 **Order Receipt Confirmation (orderReceipt)**:
 
@@ -34,7 +34,7 @@ ________________________________________
 
 •	Key Features: Multi-column itemized billing breakdown, clear visual hierarchy for transactional data, and clean layout collapse on mobile viewports.
 
-•	Live Link: View Template
+•	Live Link: View Template https://github.com/a-lor25/orderReceipt
 
 **Standard Transactional Update (transactionalEmail)**:
 
@@ -42,7 +42,7 @@ ________________________________________
 
 •	Key Features: Lightweight footprint, highly focused typography, and a prominent centered Call-To-Action (CTA) button optimized for maximum click-through rates.
 
-•	Live Link: View Template
+•	Live Link: View Template https://github.com/a-lor25/transactionalEmail
 
 **Delivery & Tracking Alerts (trackingEmail)**:
 
@@ -50,17 +50,25 @@ ________________________________________
 
 •	Key Features: Clean, minimal notification card design emphasizing delivery windows, order statuses, and quick-action utility links.
 
-•	Live Link: View Template
+•	Live Link: View Template https://github.com/a-lor25/trackingEmail
 ________________________________________
 
 🎨 **Marketing & Editorial Newsletters**
+
+**Donor Support Newsletter (donorNewsletter, Volunteer job)**:
+
+•	Layout: Fluid-Responsive
+
+•	Key Features: Editorial storytelling layout combining striking imagery, clean content blocks, and distinct callouts for non-profit fundraising metrics.
+
+•	Live Link: View Template https://github.com/a-lor25/donorNewsletter
 
 **iCanvas Promotional Campaign (iCanvasPromoEmail)**:
 
 •	Layout: Fluid-Responsive
 
 •	Key Features: Image-heavy commercial grid layout with strict image ratio preservation and prominent promotional discount banner hierarchies.
-•	Live Link: View Template
+•	Live Link: View Template https://github.com/a-lor25/iCanvasPromoEmail
 
 **Movie Promo Showcase (moviePromo)**"
 
@@ -68,15 +76,15 @@ ________________________________________
 
 •	Key Features: Horizontal multi-column media grids that gracefully stack vertically into a clean single-column feed on smartphones.
 
-•	Live Link: View Template
+•	Live Link: View Template https://github.com/a-lor25/moviePromo
 
 **Toy Promotional Campaign (toyPromoEmail)**:
 
-•	Layout: Fluid-Responsive
+•	Layout: Fluid-Responsive 
 
 •	View Template Key Features: Vibrant, high-contrast grid layouts specifically optimized to showcase consumer product blocks and retain sharp image aspect ratios on varying smartphone sizes.
 
-•	Live Link: View Template Live Link: [View Template]
+•	Live Link: View Template https://github.com/a-lor25/toyPromoEmail
 
 **Fantasy Football Stats Sheet (fantasyFootballNewsletter)**:
 
@@ -84,15 +92,7 @@ ________________________________________
 
 •	Key Features: Dense data visualization using responsive data tables to neatly align dense player metrics, scores, and matchups without breaking on smaller viewports.
 
-•	Live Link: View Template
-
-**Donor Support Newsletter (donorNewsletter)**:
-
-•	Layout: Fluid-Responsive
-
-•	Key Features: Editorial storytelling layout combining striking imagery, clean content blocks, and distinct callouts for non-profit fundraising metrics.
-
-•	Live Link: View Template
+•	Live Link: View Template https://github.com/a-lor25/fantasyFootballNewsletter
 
 **Thanksgiving Donation Drive (thanksgivingDonation)**:
 
@@ -100,7 +100,7 @@ ________________________________________
 
 •	Key Features: Seasonal color palleted layout featuring structured greeting typography, personalized content containers, and clear financial support CTAs.
 
-•	Live Link: View Template
+•	Live Link: View Template https://github.com/a-lor25/thanksgivingDonation
 
 **Standard Editorial Feed (newsletterEmail)**:
 
@@ -108,7 +108,7 @@ ________________________________________
 
 •	Key Features: A flexible content layout designed for mixed media feeds, featuring alternating image-and-text rows that stack seamlessly on mobile screens.
 
-•	Live Link: View Template
+•	Live Link: View Template https://github.com/a-lor25/newsletterEmail
 ________________________________________
 
 📱 **Supported Clients & Platforms**
