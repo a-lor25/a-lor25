@@ -70,6 +70,14 @@ ________________________________________
 
 •	Live Link: View Template
 
+**Toy Promotional Campaign (toyPromoEmail)**:
+
+•	Layout: Fluid-Responsive
+
+•	View Template Key Features: Vibrant, high-contrast grid layouts specifically optimized to showcase consumer product blocks and retain sharp image aspect ratios on varying smartphone sizes.
+
+•	Live Link: View Template Live Link: [View Template]
+
 **Fantasy Football Stats Sheet (fantasyFootballNewsletter)**:
 
 •	Layout: Fluid-Responsive
