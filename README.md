@@ -5,7 +5,7 @@ ________________________________________
 
 🛠️ **Core Engineering Principles**
 
-Unlike traditional web development, HTML email engineering requires building within the rigid constraints of fragmented rendering engines. Every project in this portfolio is built using:
+Unlike traditional web development, HTML email development requires building within the rigid constraints of fragmented rendering engines. Every project in this portfolio is built using:
 
 •	Nested Table Grid Systems: Utilizing legacy HTML <table> architectures for universally stable layouts.
 
@@ -18,7 +18,7 @@ ________________________________________
 
 📂 **Featured Templates**
 
-📈 **Transactional & Notification Email**s
+📈 **Transactional & Notification Emails**
 
 **UPS Tracking Recreation (UPS-trackingEmail)**:
 
@@ -78,7 +78,7 @@ ________________________________________
 
 •	Live Link: View Template https://a-lor25.github.io/moviePromo
 
-**Toy Promotional Campaign (toyPromoEmail)**:
+**Toy Announcement Campaign (toyAnnouncementEmail)**:
 
 •	Layout: Fluid-Responsive 
 
